@@ -1,11 +1,12 @@
-# #1
+# Editing Turnier aufschalten | Ajouter un tournoi | Add a tournament
+## #1
 
 * Klicken auf den Button: Neues Turnier hinzufügen
 * Cliquer sur le boutton : Ajouter un nouveau tournoi
 * Click on the button: Add a new tournament
 [[images/add_tournament.png]]
 
-# #2
+## #2
 
 ### Alle Daten eingeben | entrer toutes les données | enter all data:
 
@@ -37,7 +38,7 @@ sélectionné | your club is automatically selected`
   * IMPORTANT - ces informations sont publiquement visibles (public/parent)
   * IMPORTANT - these entries are publicy available (crowd/parents)
 
-# #3
+## #3
 
 * Klicken auf hinzufügen
 * Cliquer sur ajouter
