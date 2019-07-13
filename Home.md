@@ -1,4 +1,4 @@
-# Welcome to the swiss-hockey-tool wiki!
+# Willkommen, Bienvenue, Welcome to the swiss-hockey-tool wiki!
 
 * **The majority of the articles are written in three languages, German, French and English.**
 * **Die meisten Artikel sind in drei Sprachen verfasst, Deutsch, Französisch und Englisch.**
