@@ -7,6 +7,13 @@
 
 ***
 
+Finden Sie auf der rechten Seite das Thema, nach dem Sie suchen.
+
+Kurze Einführung für Team Manager, jeweils verfügbar unter [Zugang](https://github.com/At3flo/swiss-hockey-tool/wiki/Access) und [Hinzufügen einer neuen Turnierseite](https://github.com/At3flo/swiss-hockey-tool/wiki/Turnier-aufschalten-%7C-Ajouter-un-tournoi-%7C-Add-a-tournament).
+
+Trouvez sur le côté droit le sujet que vous recherchez.
+
+Brève introduction pour Team Manager, respectivement disponible sur les pages [accès](https://github.com/At3flo/swiss-hockey-tool/wiki/Access) et [ajouter un nouveau tournoi](https://github.com/At3flo/swiss-hockey-tool/wiki/Turnier-aufschalten-%7C-Ajouter-un-tournoi-%7C-Add-a-tournament).
 
 Find on the right side the topic you are searching for.
 
