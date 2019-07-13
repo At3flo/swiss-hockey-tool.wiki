@@ -1,2 +1,2 @@
-Welcome to the swiss-hockey-tool wiki!
+# Welcome to the swiss-hockey-tool wiki!
 
