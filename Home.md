@@ -1,8 +1,8 @@
 # Welcome to the swiss-hockey-tool wiki!
 
-**The majority of the articles are written in three languages, German, French and English.**
-**Die meisten Artikel sind in drei Sprachen verfasst, Deutsch, Französisch und Englisch.**
-**La majorité des articles sont écrits en trois langues, allemand, français et anglais.**
+* **The majority of the articles are written in three languages, German, French and English.**
+* **Die meisten Artikel sind in drei Sprachen verfasst, Deutsch, Französisch und Englisch.**
+* **La majorité des articles sont écrits en trois langues, allemand, français et anglais.**
 
 Find on the right side the topic you are searching for.
 
