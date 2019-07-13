@@ -3,6 +3,7 @@
 * Klicken auf den Button: Neues Turnier hinzufügen
 * Cliquer sur le boutton : Ajouter un nouveau tournoi
 * Click on the button: Add a new tournament
+[[images/add_tournament.png]]
 
 # #2
 
@@ -30,12 +31,14 @@ sélectionné | your club is automatically selected`
   * En cas d'indécision sur les catégorie par exemple Elite/Challenge/Filles merci de répartir (e.g. nombre max d'équipe = 8, encore indécis -> 4 Elite & 4 Challenge), ou sinon se décider clairement pour une catégorie.
   * In case of indescision regarding Elite/Challenge/Girls please split (e.g. max number of participating teams = 8, undecided -> 4 Elite & 4 Challenge), otherwise decide clearly for a category.
 
+* Sonstige Informationen (optional) | autres informations (optionel) | other information (optional): `z.B. Infos betreffend Zeitrahmen einzelner Kategorien, Infos zum Veranstaltungsort | par exemple période de jeu pour chaque catégorie, infos sur le transport jusqu'au lieu | e.g. information regarding time frames of individual categories, information about the venue`
 
-WICHTIG/IMPORTANT - diese Einträge sind öffentlich einsehbar
-* Sonstige Informationen (optional) | autres informations (optionel) | other information (optional): `z.B. Infos betreffend Zeitrahmen einzelner Kategorien, Infos zum Veranstaltungsort | par exemple période de jeu pour chaque catégorie, infos sur le transport jusqu'au lieu | e.g. information regarding time frames of individual categories, information about the venue
-
-diese Infos sind öffentlich einsehbar (Publikum/Eltern) | par exemple | these entries are publicy available, here 
--&gt; this information also see parents
+  * WICHTIG - diese Infos sind öffentlich einsehbar (Publikum/Eltern) 
+  * IMPORTANT - ces informations sont publiquement visibles (public/parent)
+  * IMPORTANT - these entries are publicy available (crowd/parents)
 
 # #3
-* Turnier hinzufügen/add tournament
+
+* Klicken auf hinzufügen
+* Cliquer sur ajouter
+* Click on add
