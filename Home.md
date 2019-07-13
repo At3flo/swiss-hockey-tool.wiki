@@ -6,4 +6,4 @@
 
 Find on the right side the topic you are searching for.
 
-Short introduction for Team Manager, respectivelly [Access](https://github.com/At3flo/swiss-hockey-tool/wiki/Access) and [Add a new tournament](https://github.com/At3flo/swiss-hockey-tool/wiki/Turnier-aufschalten-%7C-Ajouter-un-tournoi-%7C-Add-a-tournament).
+Short introduction for Team Manager, respectivelly available on [Access](https://github.com/At3flo/swiss-hockey-tool/wiki/Access) and [Add a new tournament](https://github.com/At3flo/swiss-hockey-tool/wiki/Turnier-aufschalten-%7C-Ajouter-un-tournoi-%7C-Add-a-tournament) pages.
