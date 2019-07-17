@@ -24,7 +24,9 @@ Find on the right side the topic you are searching for.
 
 ### Filtern | filtres | filters
 
-* Datumsbereich | période | date range: `auf Hauptseite ist über Datumsbereich oder Veranstalter gezielte Suche von Turnieren möglich | il est possible de filtrer par date et par organisateur sur la home page | on the main page a targeted search for tournaments is possible via data range or organizer`
+* Datumsbereich | période | date range: `auf Hauptseite ist über Datumsbereich gezielte Suche von Turnieren möglich | il est possible de filtrer par date sur la home page | on the main page a targeted search for tournaments is possible via date range`
+* Veranstalter | organisateur | organizer: `es ist möglich über Veranstalter gezielte Turnieren zu suchen | il est possible de filtrer par organisateur | a targeted search for tournaments is possible via organizer`
+* Kategorie | catégorie | category: `es ist auch möglich, nach Kategorien zu filtern | il est également possible de filtrer par catégorie | it is also possible to filter by category`
 
 ### Zusatzinfos | données supplémentaires | additional information
 * "+" `Zusatzinfos anklicken | cliquer sur le plus permet d'afficher les informations supplémentaires | click additional information`
